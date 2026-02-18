@@ -1,4 +1,4 @@
-# سياسة الخصوصية - الهلال الأخضر
+# سياسة الخصوصية - القمر الأخضر
 # Privacy Policy - Green Crescent
 
 **آخر تحديث:** [2026/02/18]  
@@ -8,9 +8,9 @@
 
 ## 1. مقدمة | Introduction
 
-نرحب بكم في تطبيق "الهلال الأخضر" (Green Crescent). نحن ملتزمون بحماية خصوصيتكم وبياناتكم الشخصية. توضح سياسة الخصوصية هذه كيفية جمع واستخدام وحماية المعلومات التي تقدمونها لنا عند استخدام التطبيق.
+نرحب بكم في تطبيق "القمر الأخضر" (Green Crescent). نحن ملتزمون بحماية خصوصيتكم وبياناتكم الشخصية. توضح سياسة الخصوصية هذه كيفية جمع واستخدام وحماية المعلومات التي تقدمونها لنا عند استخدام التطبيق.
 
-Welcome to the "الهلال الأخضر" (Green Crescent) application. We are committed to protecting your privacy and personal data. This privacy policy explains how we collect, use, and protect the information you provide to us when using the application.
+Welcome to the "القمر الأخضر" (Green Crescent) application. We are committed to protecting your privacy and personal data. This privacy policy explains how we collect, use, and protect the information you provide to us when using the application.
 
 ---
 
@@ -280,9 +280,9 @@ We are committed to complying with applicable laws and regulations regarding dat
 
 ## 14. موافقتك | Your Consent
 
-باستخدام تطبيق "الهلال الأخضر"، فإنك توافق على جمع واستخدام معلوماتك وفقاً لسياسة الخصوصية هذه. إذا كنت لا توافق على هذه السياسة، يرجى عدم استخدام التطبيق.
+باستخدام تطبيق "القمر الأخضر"، فإنك توافق على جمع واستخدام معلوماتك وفقاً لسياسة الخصوصية هذه. إذا كنت لا توافق على هذه السياسة، يرجى عدم استخدام التطبيق.
 
-By using the "الهلال الأخضر" application, you consent to the collection and use of your information in accordance with this privacy policy. If you do not agree to this policy, please do not use the application.
+By using the "القمر الأخضر" application, you consent to the collection and use of your information in accordance with this privacy policy. If you do not agree to this policy, please do not use the application.
 
 ---
 
@@ -311,7 +311,7 @@ All these permissions are optional and you can deny them, but denying them may a
 
 ---
 
-**شكراً لاستخدام تطبيق الهلال الأخضر**  
+**شكراً لاستخدام تطبيق القمر الأخضر**  
 **Thank you for using the Green Crescent application**
 
 ---
