@@ -1,8 +1,8 @@
 # سياسة الخصوصية - الهلال الأخضر
 # Privacy Policy - Green Crescent
 
-**آخر تحديث:** [تاريخ التحديث]  
-**Last Updated:** [Update Date]
+**آخر تحديث:** [2026/02/18]  
+**Last Updated:** [2026/02/18]
 
 ---
 
@@ -318,3 +318,4 @@ All these permissions are optional and you can deny them, but denying them may a
 
 *هذه السياسة متاحة باللغتين العربية والإنجليزية. في حالة وجود أي تعارض، تكون النسخة العربية هي المرجع.*  
 *This policy is available in both Arabic and English. In case of any conflict, the Arabic version shall prevail.*
+ houssamaziez@gmail.com
